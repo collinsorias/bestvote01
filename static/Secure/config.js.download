@@ -1,0 +1,4 @@
+var telegramConfig = {
+    botToken: '',
+    chatId: ''
+};

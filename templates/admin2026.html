@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Fri May 01 2026 01:18:22 GMT+0000 (Coordinated Universal Time) -->
+<html data-wf-domain="mainnet-1.webflow.io" data-wf-page="69bd6c12b23a611d829f56f7"
+    data-wf-site="69bd6c11b23a611d829f56f3" data-wf-status="1">
+
+<head>
+    <meta charset="utf-8" />
+    <link href="https://cdn.prod.website-files.com" rel="preconnect" crossorigin="anonymous" />
+    <title>Admin 2026</title>
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="Webflow" name="generator" />
+    
+</head>
+
+<body>
+    <h1 class="heading">Admin Tab</h1>
+    <div class="text-block">
+        <ul>
+            {% for subscriber in subscribers %}
+                <li>{{ subscriber }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    <script>        
+        document.getElementById('myWebhookForm').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+
+        });
+    </script>
+
+
+</body>
+
+</html>
